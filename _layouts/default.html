@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#ffffff">
+  {%- if site.prototype %}
+  <meta name="robots" content="noindex">
+  {%- endif %}
+  {% seo %}
+  <link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+
+  <link rel="preload" href="{{ '/assets/fonts/literata-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/figtree-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  {%- if page.hero and site.hero_style == "layered" %}
+  <link rel="preload" as="image" fetchpriority="high"
+        imagesrcset="{% include srcset.html base='/assets/img/hero-layers/sky' widths='1000,1600,2400' %}"
+        imagesizes="(max-width: 600px) 600px, 100vw">
+  <link rel="preload" as="image" fetchpriority="high"
+        imagesrcset="{% include srcset.html base='/assets/img/hero-layers/front' widths='595,951,1427' %}"
+        imagesizes="(max-width: 600px) 357px, 60vw">
+  {%- elsif page.hero %}
+  <link rel="preload" as="image" fetchpriority="high"
+        imagesrcset="{% include srcset.html base=page.hero widths=page.hero_widths %}"
+        imagesizes="{{ page.hero_sizes }}">
+  {%- endif %}
+  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {%- if page.book_schema %}
+  {% include schema-book.html %}
+  {%- endif %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% include header.html %}
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  {% include footer.html %}
+  <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>

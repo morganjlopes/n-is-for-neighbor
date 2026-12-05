@@ -1,0 +1,7 @@
+{%- if site.phase == "announce" -%}
+<a class="btn btn-primary {{ include.class }}" href="{{ '/#updates' | relative_url }}">Notify me</a>
+{%- elsif site.checkout_url -%}
+<a class="btn btn-primary {{ include.class }}" href="{{ site.checkout_url }}">Pre-order Now</a>
+{%- else -%}
+<a class="btn btn-primary {{ include.class }}" href="mailto:{{ site.contact_email }}?subject=Pre-order%3A%20N%20is%20for%20Neighbor&amp;body=Hi!%20I'd%20like%20to%20pre-order%3A%0A%0AN%20is%20for%20Neighbor%20(%24{{ site.price }})%0AQuantity%3A%201%0A%0AShip%20to%3A%0A">Pre-order Now</a>
+{%- endif -%}

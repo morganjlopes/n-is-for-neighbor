@@ -1,0 +1,76 @@
+---
+title: "Pre-order N is for Neighbor, a Picture Book About Homelessness"
+description: "Pre-order N is for Neighbor: The ABCs of Homelessness, an illustrated picture book for ages 4 to 7 by Kevin F. Adler and Morgan J. Lopes. Bulk copies for classrooms, libraries and nonprofits."
+permalink: /pre-order/
+book_schema: true
+---
+<section class="page-hero" aria-labelledby="po-title">
+  <div class="wrap po-grid">
+    <div class="po-copy">
+      <h1 id="po-title">{% if site.phase == "announce" %}N is for Neighbor is coming soon{% else %}Pre-order N is for Neighbor{% endif %}</h1>
+      <p class="lede">The ABCs of Homelessness: Alex and Cookie&rsquo;s story in 26 illustrated letters, for readers ages 4 to 7 and the grown-ups who read with them.</p>
+      <p class="po-price">{% if site.phase == "announce" %}Pre-orders open soon{% else %}${{ site.price }} <span>USD plus shipping</span>{% endif %}</p>
+      <div class="button-row">
+        {% include preorder-button.html %}
+        <a class="btn btn-outline" href="#options">Bulk and partner orders</a>
+      </div>
+      {%- unless site.checkout_url %}
+      <p class="po-note">Pre-orders open an email to <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> until online checkout is connected.</p>
+      {%- endunless %}
+    </div>
+    <figure class="po-art">
+      {%- if site.cover %}
+      <img class="po-cover" src="{{ site.cover | relative_url }}" width="800" height="800" fetchpriority="high" alt="Cover of N is for Neighbor: The ABCs of Homelessness">
+      {%- else %}
+      <img src="{{ '/assets/img/spreads/a-1000.webp' | relative_url }}"
+           srcset="{% include srcset.html base='/assets/img/spreads/a' widths='640,1000,1600' %}"
+           sizes="(max-width: 900px) 92vw, 640px" width="1600" height="800" fetchpriority="high"
+           alt="The A is for Alex spread: Alex sits on a park bench at dusk with Cookie and a pile of bags">
+      {%- endif %}
+    </figure>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="details-title">
+  <div class="wrap">
+    <h2 id="details-title" class="sr-only">Book details</h2>
+    <dl class="facts facts--wide">
+      <div><dt>Written by</dt><dd>Kevin F. Adler and Morgan J. Lopes</dd></div>
+      <div><dt>Illustrated by</dt><dd>Agus Nugraha</dd></div>
+      <div><dt>For ages</dt><dd>4 to 7</dd></div>
+      <div><dt>Size</dt><dd>8.5 &times; 8.5 in, full color</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band tint" id="options" aria-labelledby="options-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="options-title">Copies for every kind of reader</h2>
+      <p>One for bedtime, a stack for a classroom, or a box for the families your organization serves.</p>
+    </div>
+    {% include preorder-options.html %}
+  </div>
+</section>
+
+<section class="band" aria-labelledby="po-faq-title">
+  <div class="wrap faq-grid">
+    <h2 id="po-faq-title">About your order</h2>
+    <div class="faq">
+      <details open>
+        <summary>When will my copy ship?</summary>
+        <p>As soon as the first printing is ready. We&rsquo;ll email everyone who pre-orders with the ship date.</p>
+      </details>
+      <details>
+        <summary>Can I buy copies to give away?</summary>
+        <p>Yes. Email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> and tell us where the copies are going.</p>
+      </details>
+      <details>
+        <summary>Is there a guide for grown-ups?</summary>
+        <p>Yes. The <a href="{{ '/parents-and-teachers/' | relative_url }}">parents and teachers guide</a> has questions to talk through, words that help, and small ways to help together.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+{% include updates-band.html id="updates-email-po" %}

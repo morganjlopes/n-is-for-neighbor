@@ -1,0 +1,53 @@
+title: N is for Neighbor
+tagline: The ABCs of Homelessness
+description: >-
+  A picture book for ages 4 to 7 that follows Alex and Cookie from A to Z and
+  helps families talk about homelessness with honesty and care.
+url: https://morganjlopes.github.io
+baseurl: /n-is-for-neighbor
+lang: en_US
+logo: /assets/img/apple-touch-icon.png
+author: Kevin F. Adler and Morgan J. Lopes
+theme: null
+
+# true adds noindex and the footer note about placeholder details.
+prototype: true
+
+# announce: lead with launch updates. preorder: lead with Pre-order Now.
+phase: preorder
+price: "18.99"
+currency: USD
+
+# Paste a Stripe Payment Link here. Empty sends pre-orders to contact_email.
+checkout_url:
+
+# Placeholder: the book has no domain or inbox yet.
+contact_email: hello@nisforneighbor.com
+
+# Form endpoint from Kit, Buttondown or Mailchimp. Empty shows a "not connected" note.
+subscribe_action:
+subscribe_field: email
+
+# plate: the framed illustration beside the title. layered: the full-width scene, split into layers that drift as the page scrolls.
+hero_style: layered
+
+# Set to a cover image path (e.g. /assets/img/cover.webp) once Agus's final cover is exported.
+cover:
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      image: /assets/img/og/home.jpg
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle

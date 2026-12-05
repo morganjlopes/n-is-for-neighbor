@@ -1,0 +1,262 @@
+---
+hero: /assets/img/hero-alex
+hero_widths: "480,800,1200"
+hero_sizes: "(max-width: 820px) 92vw, 600px"
+book_schema: true
+---
+{%- assign samples = site.data.letters | where: "sample", true -%}
+
+{%- if site.hero_style == "layered" %}
+<section class="hero hero--layered" aria-labelledby="hero-title" data-parallax>
+  <div class="hero-canvas">
+    <img class="layer layer--sky" src="{{ '/assets/img/hero-layers/sky-1600.webp' | relative_url }}"
+         srcset="{% include srcset.html base='/assets/img/hero-layers/sky' widths='1000,1600,2400' %}"
+         sizes="(max-width: 600px) 600px, 100vw" width="2400" height="1200" fetchpriority="high" alt="">
+    <div class="layer layer--lights" aria-hidden="true"><span class="glow glow--shade"></span><span class="glow glow--orb glow--orb-near"></span><span class="glow glow--orb glow--orb-far"></span></div>
+    <img class="layer layer--ground" src="{{ '/assets/img/hero-layers/ground-1600.webp' | relative_url }}"
+         srcset="{% include srcset.html base='/assets/img/hero-layers/ground' widths='1000,1600,2400' %}"
+         sizes="(max-width: 600px) 600px, 100vw" width="2400" height="282" alt="">
+    <span class="glow glow--halo" aria-hidden="true"></span>
+    <img class="layer layer--front" src="{{ '/assets/img/hero-layers/front-951.webp' | relative_url }}"
+         srcset="{% include srcset.html base='/assets/img/hero-layers/front' widths='595,951,1427' %}"
+         sizes="(max-width: 600px) 357px, 60vw" width="1427" height="1054" fetchpriority="high"
+         alt="Alex, in a yellow knit hat, sits on a park bench at dusk with Cookie the dog and a pile of bags">
+    <span class="glow glow--glass" aria-hidden="true"></span>
+    <span class="glow glow--dim" aria-hidden="true"></span>
+    <div class="layer layer--leaves">
+      <div class="leaves-sway">
+        <img class="leaves-base" src="{{ '/assets/img/hero-layers/leaves-base-584.webp' | relative_url }}"
+             srcset="{% include srcset.html base='/assets/img/hero-layers/leaves-base' widths='365,584,876' %}"
+             sizes="(max-width: 600px) 219px, 37vw" width="876" height="404" alt="">
+        <img class="leaves-tops" src="{{ '/assets/img/hero-layers/leaves-tops-584.webp' | relative_url }}"
+             srcset="{% include srcset.html base='/assets/img/hero-layers/leaves-tops' widths='365,584,876' %}"
+             sizes="(max-width: 600px) 219px, 37vw" width="876" height="404" alt="">
+        <img class="leaves-sage" src="{{ '/assets/img/hero-layers/leaves-sage-584.webp' | relative_url }}"
+             srcset="{% include srcset.html base='/assets/img/hero-layers/leaves-sage' widths='365,584,876' %}"
+             sizes="(max-width: 600px) 219px, 37vw" width="876" height="404" alt="">
+      </div>
+    </div>
+  </div>
+  <div class="hero-copy">
+    <h1 id="hero-title" class="title">N is for Neighbor</h1>
+    <p class="subtitle">The ABCs of Homelessness</p>
+    <p class="lede">A picture book for ages 4 to 7 that follows Alex and Cookie from A to Z, and helps families talk about homelessness with honesty and care.</p>
+    <div class="button-row">
+      {% include primary-cta.html %}
+      <a class="btn btn-outline" href="#peek">Peek inside</a>
+    </div>
+    <p class="byline">By Kevin F. Adler and Morgan J. Lopes. Illustrated by Agus Nugraha.</p>
+  </div>
+</section>
+{%- else %}
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-grid">
+    <div class="hero-head">
+      <h1 id="hero-title" class="title">N is for Neighbor</h1>
+      <p class="subtitle">The ABCs of Homelessness</p>
+      <p class="lede">A picture book for ages 4 to 7 that follows Alex and Cookie from A to Z, and helps families talk about homelessness with honesty and care.</p>
+    </div>
+    <div class="hero-art">
+      <img src="{{ '/assets/img/hero-alex-1200.webp' | relative_url }}"
+           srcset="{% include srcset.html base=page.hero widths=page.hero_widths %}"
+           sizes="{{ page.hero_sizes }}" width="1200" height="1200" fetchpriority="high"
+           alt="Alex, in a yellow knit hat, sits on a park bench at dusk with Cookie the dog and a pile of bags">
+    </div>
+    <div class="hero-actions">
+      <div class="button-row">
+        {% include primary-cta.html %}
+        <a class="btn btn-outline" href="#peek">Peek inside</a>
+      </div>
+      <p class="byline">By Kevin F. Adler and Morgan J. Lopes. Illustrated by Agus Nugraha.</p>
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="band about" id="book" aria-labelledby="book-title">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <h2 id="book-title">Meet Alex and Cookie</h2>
+      <p class="lead">Alex is our neighbor, but doesn&rsquo;t have a home to live in right now. Cookie goes everywhere Alex goes.</p>
+      <p>Letter by letter, N is for Neighbor follows the two of them through life without a home: carrying everything in a few small bags, finding something to eat, friends who sit close on hard days, and the kids who stop to say hello. Simple, true words give young readers a way to understand what they see, and grown-ups a gentle way to start the conversation.</p>
+      <dl class="facts">
+        <div><dt>For ages</dt><dd>4 to 7</dd></div>
+        <div><dt>Letters</dt><dd>26, A to Z</dd></div>
+        <div><dt>Size</dt><dd>8.5 &times; 8.5 in, full color</dd></div>
+        <div><dt>Read-aloud time</dt><dd>About 10 minutes</dd></div>
+      </dl>
+    </div>
+    <figure class="about-art">
+      <img src="{{ '/assets/img/walk-870.webp' | relative_url }}"
+           srcset="{% include srcset.html base='/assets/img/walk' widths='560,870' %}"
+           sizes="(max-width: 900px) min(100vw, 520px), 640px" width="870" height="800" loading="lazy" decoding="async"
+           alt="Alex walks away carrying a rolled sleeping bag and tote bags, with Cookie trotting alongside">
+    </figure>
+  </div>
+</section>
+
+<section class="band tint" id="letters" aria-labelledby="letters-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="letters-title">From A to Z with Alex and Cookie</h2>
+      <p>Every letter is one page of their story. Tap a letter marked <span class="peek-chip">Peek</span> to see its spread.</p>
+    </div>
+    <ol class="abc" role="list">
+      {%- for l in site.data.letters %}
+      {%- assign slug = l.letter | downcase %}
+      <li style="--c: var(--{{ l.color }})">
+        {%- if l.sample %}
+        <a class="tile tile--peek" href="#peek-{{ slug }}" data-peek-to="{{ slug }}">
+        {%- else %}
+        <span class="tile">
+        {%- endif %}
+          <span class="tile-letter" aria-hidden="true"><span>{{ l.letter }}</span></span>
+          <span class="tile-word"><span class="sr-only">{{ l.letter }} is for </span>{{ l.word }}</span>
+        {%- if l.sample %}
+        </a>
+        {%- else %}
+        </span>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="peek" aria-labelledby="peek-title">
+  <div class="wrap">
+    <div class="section-head section-head--row">
+      <h2 id="peek-title">Peek inside</h2>
+      <div class="peek-controls">
+        <button class="round-btn" type="button" data-peek-prev aria-label="Previous spread">&larr;</button>
+        <p class="peek-count" aria-live="polite"><span data-peek-current>1</span> of {{ samples.size }}</p>
+        <button class="round-btn" type="button" data-peek-next aria-label="Next spread">&rarr;</button>
+      </div>
+    </div>
+    <div class="peek-track" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Sample spreads from the book" data-peek-track>
+      {%- for l in samples %}
+      {%- assign slug = l.letter | downcase %}
+      {%- assign spread_base = '/assets/img/spreads/' | append: slug %}
+      <figure class="peek-slide" id="peek-{{ slug }}">
+        <img src="{{ '/assets/img/spreads/' | append: slug | append: '-1600.webp' | relative_url }}"
+             srcset="{% include srcset.html base=spread_base widths='640,1000,1600' %}"
+             sizes="(max-width: 1240px) 92vw, 1180px" width="1600" height="800"
+             loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async" alt="{{ l.scene }} The page reads: {{ l.text }}">
+        <figcaption>
+          <span class="cap-title"><span class="cap-letter" style="--c: var(--{{ l.color }})">{{ l.letter }}</span> is for {{ l.word }}</span>
+          <span class="cap-text" aria-hidden="true">&ldquo;{{ l.text }}&rdquo;</span>
+        </figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="why" aria-labelledby="why-title">
+  <div class="wrap why-grid">
+    <div>
+      <h2 id="why-title">Why we made this book</h2>
+      <p class="statement">Our unhoused neighbors are people to be loved, not problems to be solved.</p>
+    </div>
+    <div class="why-copy">
+      <p>Kevin&rsquo;s uncle lived on the streets for many years. That led Kevin to found Miracle Messages, which helps people experiencing homelessness reconnect with family and friends, and to write <a href="https://www.penguinrandomhouse.com/books/730751/when-we-walk-by-by-kevin-f-adler-and-donald-w-burnes-with-amanda-banh-and-andrijana-bilbija/">When We Walk By</a>, a book for grown-ups about homelessness and the part each of us can play.</p>
+      <p>After more than 100 talks, interviews and podcast conversations about that book, Kevin set out to write one for its youngest readers. When he shared an early preview online, hundreds of educators, parents and service providers asked for copies of a book that helps families talk about homelessness with honesty and care.</p>
+      <p>Kevin and Morgan wrote N is for Neighbor together, and Agus Nugraha brought Alex and Cookie to life.</p>
+      <blockquote class="endorsement">
+        <p>&ldquo;I loved your book and it brought me to tears&hellip; I think even policy makers need something like this to cultivate their compassion!&rdquo;</p>
+        <footer>Meagan Colvin, early reader</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="parents" aria-labelledby="parents-title">
+  <div class="wrap parents-grid">
+    <figure class="parents-art">
+      <img src="{{ '/assets/img/classroom-960.webp' | relative_url }}"
+           srcset="{% include srcset.html base='/assets/img/classroom' widths='560,960' %}"
+           sizes="(max-width: 760px) 90vw, 46vw" width="960" height="960" loading="lazy" decoding="async"
+           alt="A boy shows his class a drawing of Alex and Cookie under an alphabet banner">
+    </figure>
+    <div class="parents-copy">
+      <h2 id="parents-title">For parents and teachers</h2>
+      <p class="lead">Conversations about homelessness can feel daunting, but they matter. You may not have every answer, and you don&rsquo;t need to.</p>
+      <p>A few questions to talk through after reading:</p>
+      <ul class="questions" role="list">
+        <li>What is a neighbor? How can we be good neighbors to everyone?</li>
+        <li>Why might someone not have a home?</li>
+        <li>What&rsquo;s something kind you could do for someone having a hard day?</li>
+      </ul>
+      <a class="btn btn-primary" href="{{ '/parents-and-teachers/' | relative_url }}">Read the guide for grown-ups</a>
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="pre-order" aria-labelledby="order-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="order-title">{% if site.phase == "announce" %}Get your copy{% else %}Pre-order your copy{% endif %}</h2>
+      <p>Every copy helps put Alex and Cookie&rsquo;s story in front of more families, classrooms and libraries.</p>
+    </div>
+    {% include preorder-options.html %}
+  </div>
+</section>
+
+<section class="band" id="authors" aria-labelledby="authors-title">
+  <div class="wrap">
+    <h2 id="authors-title">About the authors</h2>
+    <div class="authors">
+      <article class="author">
+        <img class="author-photo" src="{{ '/assets/img/kevin.webp' | relative_url }}" width="400" height="400" loading="lazy" decoding="async" alt="Illustrated portrait of Kevin F. Adler">
+        <div>
+          <h3>Kevin F. Adler</h3>
+          <p>Kevin believes everyone is someone&rsquo;s somebody. Inspired by his uncle, who lived on the streets for many years, Kevin founded Miracle Messages to help people experiencing homelessness reconnect with family and friends, and with the rest of us as neighbors. He is also the author of When We Walk By and When We Walk By: The Workbook. To Kevin, our unhoused neighbors are people to be loved, not problems to be solved.</p>
+          <p class="author-links"><a href="https://kevinfadler.com">kevinfadler.com</a> <a href="https://www.instagram.com/kevinfadler/">Instagram</a></p>
+        </div>
+      </article>
+      <article class="author">
+        <img class="author-photo" src="{{ '/assets/img/morgan.webp' | relative_url }}" width="400" height="400" loading="lazy" decoding="async" alt="Illustrated portrait of Morgan J. Lopes">
+        <div>
+          <h3>Morgan J. Lopes</h3>
+          <p>Morgan loves building ideas and helping people. Since 2010, he has worked with many founders to turn small ideas into real things that make a difference. He cares deeply about people and their stories, which is why he helped create N is for Neighbor.</p>
+          <p class="author-links"><a href="https://www.morganjlopes.com">morganjlopes.com</a> <a href="https://www.instagram.com/morganjlopes/">Instagram</a></p>
+        </div>
+      </article>
+    </div>
+    <p class="illustrator">Illustrations by <strong>Agus Nugraha</strong>, including the portraits above.</p>
+  </div>
+</section>
+
+<section class="band tint" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <h2 id="faq-title">Questions grown-ups ask</h2>
+    <div class="faq">
+      <details open>
+        <summary>What age is the book for?</summary>
+        <p>Ages 4 to 7, read together with a grown-up. It&rsquo;s written for classroom and library story times, too.</p>
+      </details>
+      <details>
+        <summary>Isn&rsquo;t homelessness a heavy topic for young kids?</summary>
+        <p>Kids already notice neighbors without homes, and they have questions. The book answers them in short, kind sentences, follows one friendly pair instead of statistics, and builds in safety cues like helping &ldquo;with a grown-up.&rdquo;</p>
+      </details>
+      <details>
+        <summary>How long does it take to read?</summary>
+        <p>About 10 minutes aloud. You can also read a few letters at a time and talk about each one.</p>
+      </details>
+      <details>
+        <summary>When will my copy ship?</summary>
+        <p>As soon as the first printing is ready. We&rsquo;ll email everyone who pre-orders with the ship date.</p>
+      </details>
+      <details>
+        <summary>Can I order copies for a school, library or organization?</summary>
+        <p>Yes. See <a href="#pre-order">bulk and partner options</a> or email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
+      </details>
+      <details>
+        <summary>Is the book connected to Miracle Messages?</summary>
+        <p>No. Kevin founded Miracle Messages, but N is for Neighbor is an independent project by Kevin and Morgan.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+{% include updates-band.html id="updates-email" %}

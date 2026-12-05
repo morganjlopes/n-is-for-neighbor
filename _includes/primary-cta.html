@@ -1,0 +1,5 @@
+{%- if site.phase == "announce" -%}
+<a class="btn btn-primary {{ include.class }}" href="{{ '/#updates' | relative_url }}">Get<span class="cta-more">&nbsp;launch</span>&nbsp;updates</a>
+{%- else -%}
+<a class="btn btn-primary {{ include.class }}" href="{{ '/pre-order/' | relative_url }}">Pre-order<span class="cta-more">&nbsp;Now</span></a>
+{%- endif -%}

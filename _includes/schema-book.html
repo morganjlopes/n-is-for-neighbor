@@ -1,0 +1,25 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "N is for Neighbor: The ABCs of Homelessness",
+    "description": {{ site.description | jsonify }},
+    "url": {{ '/' | absolute_url | jsonify }},
+    "image": {{ site.cover | default: '/assets/img/og/home.jpg' | absolute_url | jsonify }},
+    "inLanguage": "en",
+    "genre": "Children's picture book",
+    "author": [
+      { "@type": "Person", "name": "Kevin F. Adler", "url": "https://kevinfadler.com" },
+      { "@type": "Person", "name": "Morgan J. Lopes", "url": "https://www.morganjlopes.com" }
+    ],
+    "illustrator": { "@type": "Person", "name": "Agus Nugraha" },
+    "audience": { "@type": "PeopleAudience", "suggestedMinAge": 4, "suggestedMaxAge": 7 },
+    "offers": {
+      "@type": "Offer",
+      "price": {{ site.price | jsonify }},
+      "priceCurrency": {{ site.currency | jsonify }},
+      "availability": "https://schema.org/PreOrder",
+      "url": {{ '/pre-order/' | absolute_url | jsonify }}
+    }
+  }
+</script>

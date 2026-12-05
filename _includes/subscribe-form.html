@@ -1,0 +1,8 @@
+<form class="subscribe"{% if site.subscribe_action %} action="{{ site.subscribe_action }}" method="post"{% endif %} data-subscribe>
+  <label class="subscribe-label" for="{{ include.id }}">Email address</label>
+  <div class="subscribe-row">
+    <input id="{{ include.id }}" name="{{ site.subscribe_field | default: 'email' }}" type="email" autocomplete="email" inputmode="email" required>
+    <button class="btn btn-light" type="submit">Sign up</button>
+  </div>
+  <p class="subscribe-status" role="status" data-subscribe-status></p>
+</form>

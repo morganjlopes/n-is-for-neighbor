@@ -1,0 +1,4 @@
+{%- assign ws = include.widths | split: "," -%}
+{%- for w in ws -%}
+{{ include.base | append: "-" | append: w | append: ".webp" | relative_url }} {{ w }}w{% unless forloop.last %}, {% endunless %}
+{%- endfor -%}

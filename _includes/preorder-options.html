@@ -1,0 +1,23 @@
+<div class="options">
+  <article class="option option--family">
+    <h3>For your family</h3>
+    <p class="option-figure">{% if site.phase == "announce" %}Coming soon{% else %}${{ site.price }}{% endif %}</p>
+    <p>One copy of N is for Neighbor, shipped to your door as soon as the first printing is ready.</p>
+    {% include preorder-button.html %}
+  </article>
+
+  <article class="option option--class">
+    <h3>For classrooms and libraries</h3>
+    <p class="option-figure">5+ copies</p>
+    <p>Bulk pricing for teachers, librarians and schools, with the discussion guide for grown-ups.</p>
+    <a class="btn btn-outline" href="mailto:{{ site.contact_email }}?subject=Bulk%20order%3A%20N%20is%20for%20Neighbor&amp;body=School%20or%20library%3A%20%0ANumber%20of%20copies%3A%20%0AShip%20to%3A%20">Ask about bulk orders</a>
+  </article>
+
+  <article class="option option--partner">
+    <h3>For partners</h3>
+    <p class="option-figure">Let&rsquo;s talk</p>
+    <p>Nonprofits that serve unhoused neighbors, bookstores and creators: carry the book, give it to the families you serve, or host a reading.</p>
+    <a class="btn btn-outline" href="mailto:{{ site.contact_email }}?subject=Partnering%20on%20N%20is%20for%20Neighbor">Partner with us</a>
+  </article>
+</div>
+<p class="options-note">Questions about an order? Email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>

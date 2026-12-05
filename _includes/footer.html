@@ -1,0 +1,40 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p class="footer-title">N is for Neighbor</p>
+        <p>The ABCs of Homelessness. A picture book for ages 4 to 7 by Kevin F. Adler and Morgan J. Lopes, illustrated by Agus Nugraha.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">The book</h2>
+        <ul role="list">
+          <li><a href="{{ '/#book' | relative_url }}">About the book</a></li>
+          <li><a href="{{ '/#peek' | relative_url }}">Peek inside</a></li>
+          <li><a href="{{ '/pre-order/' | relative_url }}">Pre-order</a></li>
+          <li><a href="{{ '/#authors' | relative_url }}">About the authors</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Grown-ups</h2>
+        <ul role="list">
+          <li><a href="{{ '/parents-and-teachers/' | relative_url }}">Parents &amp; teachers</a></li>
+          <li><a href="{{ '/pre-order/#options' | relative_url }}">Classroom sets</a></li>
+          <li><a href="{{ '/#faq' | relative_url }}">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Contact</h2>
+        <ul role="list">
+          <li><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></li>
+          <li><a href="{{ '/#updates' | relative_url }}">Get launch updates</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Text &copy; {{ site.time | date: "%Y" }} Kevin F. Adler and Morgan J. Lopes. Illustrations &copy; {{ site.time | date: "%Y" }} Agus Nugraha. All rights reserved.</p>
+      {%- if site.prototype %}
+      <p>Prototype site: the price, contact email and checkout are placeholders.</p>
+      {%- endif %}
+    </div>
+  </div>
+</footer>

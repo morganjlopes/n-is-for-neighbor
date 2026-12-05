@@ -1,0 +1,98 @@
+# One entry per page of the book. Entries with `sample: true` appear in Peek inside and need
+# `scene` (the illustration), `text` (the page) and assets/img/spreads/<letter>-{640,1000,1600}.webp.
+- letter: A
+  word: Alex
+  color: blue
+  sample: true
+  scene: "Alex, in a yellow knit hat, sits on a park bench at dusk beside Cookie the dog and a pile of bags."
+  text: "This is Alex. Alex is our neighbor, but doesn't have a home to live in right now. Sometimes, Alex feels a little lonely."
+- letter: B
+  word: Belongings
+  color: purple
+  sample: true
+  scene: "Alex slips in the rain as papers, socks and a toothbrush fly out of a box and bag, while Cookie splashes in a puddle."
+  text: "Alex carries everything in a backpack and a few small bags. Without a home, there's no safe, dry place to keep things."
+- letter: C
+  word: Companion
+  color: orange
+  sample: true
+  scene: "On a wet city sidewalk, Alex sits among scattered belongings while Cookie carries a book back to them. Other neighbors rest nearby with their pets."
+  text: "This is Cookie. Cookie goes everywhere Alex goes, and they love each other very much."
+- letter: D
+  word: Dream
+  color: purple
+  sample: true
+  scene: "Alex plays fetch with Cookie on a park bench, and a thought bubble shows the two of them playing in front of a little house."
+  text: "Alex and Cookie have big dreams. They dream of a safe, cozy home and feeling valued as neighbors."
+- letter: E
+  word: Eating
+  color: orange
+- letter: F
+  word: Friends
+  color: red
+- letter: G
+  word: Grace
+  color: blue
+- letter: H
+  word: Home
+  color: purple
+- letter: I
+  word: Invisible
+  color: purple
+  sample: true
+  scene: "Alex waves while sitting with two other neighbors on a busy sidewalk, as faded, faceless passersby hurry past looking at their phones."
+  text: "When we walk by Alex and Cookie without a smile or hello, they can sometimes feel invisible, like, poof! They're not even there."
+- letter: J
+  word: Jobs
+  color: orange
+- letter: K
+  word: Kids
+  color: red
+- letter: L
+  word: Library
+  color: orange
+- letter: M
+  word: Medicine
+  color: purple
+- letter: N
+  word: Neighbor
+  color: red
+- letter: O
+  word: Outreach
+  color: pink
+- letter: P
+  word: Parents
+  color: purple
+- letter: Q
+  word: Questions
+  color: orange
+  sample: true
+  scene: "A smiling boy points toward Alex and Cookie while holding his mom's hand on a park path."
+  text: "It's okay to ask questions about neighbors like Alex and Cookie! That's how we learn."
+- letter: R
+  word: Reasons
+  color: red
+- letter: S
+  word: Shelter
+  color: blue
+- letter: T
+  word: Teach
+  color: orange
+- letter: U
+  word: Understand
+  color: purple
+- letter: V
+  word: Voice
+  color: purple
+- letter: W
+  word: Weather
+  color: purple
+- letter: X
+  word: eXtra
+  color: orange
+- letter: Y
+  word: You
+  color: purple
+- letter: Z
+  word: Zzz
+  color: orange
