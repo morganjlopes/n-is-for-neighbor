@@ -237,6 +237,10 @@ h2 { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; margin: 0 0 16px; }
 .author { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 22px; align-items: start; }
 .author-photo { width: 128px; height: 128px; border-radius: 50%; background: var(--tint); object-fit: cover; }
 .author h3 { margin: 4px 0 8px; font-size: 22px; line-height: 1.2; }
+.author-points { display: grid; gap: 10px; margin: 0 0 1em; padding: 0; list-style: none; }
+.author-points li { position: relative; padding-left: 20px; }
+.author-points li::before { content: ""; position: absolute; left: 2px; top: 0.66em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.author-points strong { color: var(--heading); font-weight: 600; }
 .author-links { display: flex; flex-wrap: wrap; gap: 6px 18px; font-weight: 600; }
 .illustrator { margin: 36px 0 0; color: var(--muted); }
 
