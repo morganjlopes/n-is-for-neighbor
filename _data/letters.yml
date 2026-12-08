@@ -15,13 +15,11 @@
 - letter: C
   word: Companion
   color: orange
-  sample: true
   scene: "On a wet city sidewalk, Alex sits among scattered belongings while Cookie carries a book back to them. Other neighbors rest nearby with their pets."
   text: "This is Cookie. Cookie goes everywhere Alex goes, and they love each other very much."
 - letter: D
   word: Dream
   color: purple
-  sample: true
   scene: "Alex plays fetch with Cookie on a park bench, and a thought bubble shows the two of them playing in front of a little house."
   text: "Alex and Cookie have big dreams. They dream of a safe, cozy home and feeling valued as neighbors."
 - letter: E
@@ -66,7 +64,6 @@
 - letter: Q
   word: Questions
   color: orange
-  sample: true
   scene: "A smiling boy points toward Alex and Cookie while holding his mom's hand on a park path."
   text: "It's okay to ask questions about neighbors like Alex and Cookie! That's how we learn."
 - letter: R

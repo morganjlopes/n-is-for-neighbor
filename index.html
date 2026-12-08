@@ -45,7 +45,7 @@ book_schema: true
       {% include primary-cta.html %}
       <a class="btn btn-outline" href="#peek">Peek inside</a>
     </div>
-    <p class="byline">By Kevin F. Adler and Morgan J. Lopes. Illustrated by Agus Nugraha.</p>
+    <p class="byline">By Kevin F. Adler, author of When We Walk By, and Morgan J. Lopes. Illustrated by Agus Nugraha.</p>
   </div>
 </section>
 {%- else %}
@@ -67,7 +67,7 @@ book_schema: true
         {% include primary-cta.html %}
         <a class="btn btn-outline" href="#peek">Peek inside</a>
       </div>
-      <p class="byline">By Kevin F. Adler and Morgan J. Lopes. Illustrated by Agus Nugraha.</p>
+      <p class="byline">By Kevin F. Adler, author of When We Walk By, and Morgan J. Lopes. Illustrated by Agus Nugraha.</p>
     </div>
   </div>
 </section>
@@ -76,9 +76,9 @@ book_schema: true
 <section class="band about" id="book" aria-labelledby="book-title">
   <div class="wrap about-grid">
     <div class="about-copy">
-      <h2 id="book-title">Meet Alex and Cookie</h2>
-      <p class="lead">Alex is our neighbor, but doesn&rsquo;t have a home to live in right now. Cookie goes everywhere Alex goes.</p>
-      <p>Letter by letter, N is for Neighbor follows the two of them through life without a home: carrying everything in a few small bags, finding something to eat, friends who sit close on hard days, and the kids who stop to say hello. Simple, true words give young readers a way to understand what they see, and grown-ups a gentle way to start the conversation.</p>
+      <h2 id="book-title">Kids notice. This book helps them understand.</h2>
+      <p class="lead">Kids see people living outside, and they have questions. N is for Neighbor answers them honestly, at their level, and gives you an easy way to start the conversation.</p>
+      <p>Alex doesn&rsquo;t have a home right now. Cookie, Alex&rsquo;s dog, goes everywhere Alex goes. Each letter is one moment from their day, told in a sentence or two, so it&rsquo;s easy to stop and talk.</p>
       <dl class="facts">
         <div><dt>For ages</dt><dd>4 to 7</dd></div>
         <div><dt>Letters</dt><dd>26, A to Z</dd></div>
@@ -159,13 +159,17 @@ book_schema: true
       <p class="statement">Our unhoused neighbors are people to be loved, not problems to be solved.</p>
     </div>
     <div class="why-copy">
-      <p>Kevin&rsquo;s uncle lived on the streets for many years. That led Kevin to found Miracle Messages, which helps people experiencing homelessness reconnect with family and friends, and to write <a href="https://www.penguinrandomhouse.com/books/730751/when-we-walk-by-by-kevin-f-adler-and-donald-w-burnes-with-amanda-banh-and-andrijana-bilbija/">When We Walk By</a>, a book for grown-ups about homelessness and the part each of us can play.</p>
-      <p>After more than 100 talks, interviews and podcast conversations about that book, Kevin set out to write one for its youngest readers. When he shared an early preview online, hundreds of educators, parents and service providers asked for copies of a book that helps families talk about homelessness with honesty and care.</p>
+      <p>Kevin&rsquo;s uncle lived on the streets for many years. That led Kevin to start Miracle Messages, which helps people experiencing homelessness reconnect with family and friends, and later to write When We Walk By for grown-ups.</p>
+      <p>After more than 100 talks, interviews and podcasts about that book, Kevin set out to write one for its youngest readers. When he shared an early preview online, hundreds of educators, parents and service providers asked for copies.</p>
       <p>Kevin and Morgan wrote N is for Neighbor together, and Agus Nugraha brought Alex and Cookie to life.</p>
-      <blockquote class="endorsement">
-        <p>&ldquo;I loved your book and it brought me to tears&hellip; I think even policy makers need something like this to cultivate their compassion!&rdquo;</p>
-        <footer>Meagan Colvin, early reader</footer>
-      </blockquote>
+    </div>
+    <div class="creds-block">
+      <p class="creds-label">Kevin&rsquo;s work on homelessness</p>
+      <dl class="creds">
+        <div><dt>10 years</dt><dd>founding and leading Miracle Messages, an award-winning national homelessness nonprofit</dd></div>
+        <div><dt>Author</dt><dd>of <a href="https://www.penguinrandomhouse.com/books/730751/when-we-walk-by-by-kevin-f-adler-and-donald-w-burnes-with-amanda-banh-and-andrijana-bilbija/">When We Walk By</a>, a book for grown-ups about homelessness and the part each of us can play</dd></div>
+        <div><dt>TED speaker</dt><dd>on reuniting unhoused neighbors with the people who love them: <a href="https://www.ted.com/talks/kevin_adler_don_t_be_a_stranger">&ldquo;Don&rsquo;t be a stranger&rdquo;</a></dd></div>
+      </dl>
     </div>
   </div>
 </section>
@@ -192,7 +196,34 @@ book_schema: true
   </div>
 </section>
 
-<section class="band tint" id="pre-order" aria-labelledby="order-title">
+<section class="band tint" id="praise" aria-labelledby="praise-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="praise-title">Early praise</h2>
+      <p>From parents, teachers and people who work alongside our unhoused neighbors.</p>
+    </div>
+    <ul class="praise" role="list">
+      {%- for q in site.data.praise %}
+      {%- if q.placeholder %}
+      {%- if site.prototype %}
+      <li class="quote quote--placeholder">
+        <span class="quote-tag">Quote to come</span>
+        <p class="quote-text">{{ q.quote }}</p>
+        <p class="quote-by"><strong>{{ q.name }}</strong>{{ q.role }}</p>
+      </li>
+      {%- endif %}
+      {%- else %}
+      <li class="quote">
+        <blockquote class="quote-text"><p>&ldquo;{{ q.quote }}&rdquo;</p></blockquote>
+        <p class="quote-by"><strong>{{ q.name }}</strong>{{ q.role }}</p>
+      </li>
+      {%- endif %}
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="pre-order" aria-labelledby="order-title">
   <div class="wrap">
     <div class="section-head">
       <h2 id="order-title">{% if site.phase == "announce" %}Get your copy{% else %}Pre-order your copy{% endif %}</h2>
@@ -202,7 +233,7 @@ book_schema: true
   </div>
 </section>
 
-<section class="band" id="authors" aria-labelledby="authors-title">
+<section class="band tint" id="authors" aria-labelledby="authors-title">
   <div class="wrap">
     <h2 id="authors-title">About the authors</h2>
     <div class="authors">
@@ -210,7 +241,7 @@ book_schema: true
         <img class="author-photo" src="{{ '/assets/img/kevin.webp' | relative_url }}" width="400" height="400" loading="lazy" decoding="async" alt="Illustrated portrait of Kevin F. Adler">
         <div>
           <h3>Kevin F. Adler</h3>
-          <p>Kevin believes everyone is someone&rsquo;s somebody. Inspired by his uncle, who lived on the streets for many years, Kevin founded Miracle Messages to help people experiencing homelessness reconnect with family and friends, and with the rest of us as neighbors. He is also the author of When We Walk By and When We Walk By: The Workbook. To Kevin, our unhoused neighbors are people to be loved, not problems to be solved.</p>
+          <p>Kevin believes everyone is someone&rsquo;s somebody. Inspired by his uncle, who lived on the streets for many years, Kevin founded Miracle Messages to help people experiencing homelessness reconnect with family and friends, and with the rest of us as neighbors, and led it for a decade as it grew into an award-winning national nonprofit. He is the author of When We Walk By and When We Walk By: The Workbook, and has spoken about homelessness on the TED stage and in more than 100 talks and interviews. To Kevin, our unhoused neighbors are people to be loved, not problems to be solved.</p>
           <p class="author-links"><a href="https://kevinfadler.com">kevinfadler.com</a> <a href="https://www.instagram.com/kevinfadler/">Instagram</a></p>
         </div>
       </article>
@@ -227,7 +258,7 @@ book_schema: true
   </div>
 </section>
 
-<section class="band tint" id="faq" aria-labelledby="faq-title">
+<section class="band" id="faq" aria-labelledby="faq-title">
   <div class="wrap faq-grid">
     <h2 id="faq-title">Questions grown-ups ask</h2>
     <div class="faq">

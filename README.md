@@ -7,6 +7,7 @@ Built the same way as Voyages of Valor: a Jekyll site that GitHub Pages can buil
 ```
 _config.yml                    launch phase, price, checkout link, contact email, sign-up form
 _data/letters.yml              all 26 letters; the ones marked sample: true appear in Peek inside
+_data/praise.yml               quotes for Early praise; placeholder entries show only while prototype: true
 index.html                     home page
 pre-order.html                 /pre-order/
 parents-and-teachers.html      /parents-and-teachers/ (the letter to parents and discussion guide)
@@ -64,6 +65,7 @@ Every page ends with a sign-up form. Set `subscribe_action` to the form endpoint
 
 - Set `prototype: false`. That removes the `noindex` tag, lets `robots.txt` allow crawlers and drops the footer note about placeholders.
 - Replace `contact_email` with a real inbox.
+- Fill `_data/praise.yml` with real quotes, each with the person's OK, and delete the placeholders.
 - Confirm `price`, then add `checkout_url`.
 - Export Agus's final cover to `assets/img/cover.webp` (800×800) and set `cover: /assets/img/cover.webp`. It then appears on the pre-order page and in the structured data.
 - Re-export the sample spreads from the final print file. These came from the October 8 proof.

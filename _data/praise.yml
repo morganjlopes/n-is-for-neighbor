@@ -1,0 +1,26 @@
+# Quotes for the Early praise section on the home page, in the order shown.
+# Get each person's OK to quote them, with the name and role they want shown.
+# Entries with placeholder: true appear only while prototype: true in _config.yml.
+- quote: "I loved your book and it brought me to tears… I think even policy makers need something like this to cultivate their compassion!"
+  name: Meagan Colvin
+  role: Early reader
+- placeholder: true
+  quote: A parent on reading it with their child, and the questions it started.
+  name: Name
+  role: Parent
+- placeholder: true
+  quote: A teacher or librarian on using it in class or at story time.
+  name: Name
+  role: Teacher or librarian, school
+- placeholder: true
+  quote: A pediatrician, counselor or child psychologist on whether it fits ages 4 to 7.
+  name: Name
+  role: Title
+- placeholder: true
+  quote: An outreach worker or nonprofit leader on whether it gets homelessness right.
+  name: Name
+  role: Title, organization
+- placeholder: true
+  quote: An author or public voice on homelessness or children's books.
+  name: Name
+  role: Author of …
