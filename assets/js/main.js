@@ -117,11 +117,30 @@
   }
 
   document.querySelectorAll("[data-subscribe]").forEach((form) => {
-    if (form.hasAttribute("action")) return;
-    form.addEventListener("submit", (event) => {
+    const status = form.querySelector("[data-subscribe-status]");
+    const button = form.querySelector("button[type=submit]");
+    form.addEventListener("submit", async (event) => {
       event.preventDefault();
-      const status = form.querySelector("[data-subscribe-status]");
-      status.textContent = "Thanks! This prototype isn't connected to a mailing list yet, so your address wasn't saved.";
+      if (!form.hasAttribute("action")) {
+        status.textContent = "Thanks! This prototype isn't connected to a mailing list yet, so your address wasn't saved.";
+        return;
+      }
+      button.disabled = true;
+      status.textContent = "Signing you up…";
+      try {
+        const response = await fetch(form.action, {
+          method: "POST",
+          body: new FormData(form),
+          headers: { Accept: "application/json" },
+        });
+        if (!response.ok) throw new Error(response.statusText);
+        form.reset();
+        status.textContent = "Thanks! You're on the list. We'll email you when there's news.";
+      } catch {
+        status.textContent = "Sorry, that didn't go through. Please try again in a moment.";
+      } finally {
+        button.disabled = false;
+      }
     });
   });
 }

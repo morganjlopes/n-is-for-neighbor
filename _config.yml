@@ -24,8 +24,8 @@ checkout_url:
 # Placeholder: the domain is live but this inbox is not set up yet.
 contact_email: hello@nisforneighbor.com
 
-# Form endpoint from Kit, Buttondown or Mailchimp. Empty shows a "not connected" note.
-subscribe_action:
+# Formspree form endpoint. Empty shows a "not connected" note.
+subscribe_action: https://formspree.io/f/myejeylv
 subscribe_field: email
 
 # plate: the framed illustration beside the title. layered: the full-width scene, split into layers that drift as the page scrolls.

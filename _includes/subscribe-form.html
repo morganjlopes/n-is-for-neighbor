@@ -4,5 +4,9 @@
     <input id="{{ include.id }}" name="{{ site.subscribe_field | default: 'email' }}" type="email" autocomplete="email" inputmode="email" required>
     <button class="btn btn-light" type="submit">Sign up</button>
   </div>
+  {%- if site.subscribe_action %}
+  <input type="hidden" name="_subject" value="New N is for Neighbor sign-up">
+  <input type="text" name="_gotcha" class="subscribe-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+  {%- endif %}
   <p class="subscribe-status" role="status" data-subscribe-status></p>
 </form>

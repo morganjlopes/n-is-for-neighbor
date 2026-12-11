@@ -59,7 +59,7 @@ Bulk and partner buttons always open an email to `contact_email`.
 
 ## Email sign-ups
 
-Every page ends with a sign-up form. Set `subscribe_action` to the form endpoint from Kit, Buttondown or Mailchimp, and `subscribe_field` to the name that service expects for the email field. While `subscribe_action` is empty, the form tells visitors it isn't connected yet and saves nothing.
+Every page ends with a sign-up form that posts to the Formspree form in `subscribe_action`; sign-ups land in the Formspree dashboard. The script submits it in place and shows the result under the field; without JavaScript the browser posts straight to Formspree. `_gotcha` is Formspree's honeypot for bots. Clear `subscribe_action` and the form tells visitors it isn't connected and saves nothing.
 
 ## Before going public
 
