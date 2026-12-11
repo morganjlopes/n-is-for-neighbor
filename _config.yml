@@ -3,8 +3,8 @@ tagline: The ABCs of Homelessness
 description: >-
   A picture book for ages 4 to 7 that follows Alex and Cookie from A to Z and
   helps families talk about homelessness with honesty and care.
-url: https://morganjlopes.github.io
-baseurl: /n-is-for-neighbor
+url: https://www.nisforneighbor.com
+baseurl: ""
 lang: en_US
 logo: /assets/img/apple-touch-icon.png
 author: Kevin F. Adler and Morgan J. Lopes
@@ -21,7 +21,7 @@ currency: USD
 # Paste a Stripe Payment Link here. Empty sends pre-orders to contact_email.
 checkout_url:
 
-# Placeholder: the book has no domain or inbox yet.
+# Placeholder: the domain is live but this inbox is not set up yet.
 contact_email: hello@nisforneighbor.com
 
 # Form endpoint from Kit, Buttondown or Mailchimp. Empty shows a "not connected" note.
