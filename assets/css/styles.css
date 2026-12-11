@@ -271,6 +271,7 @@ h2 { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; margin: 0 0 16px; }
 .subscribe-row { display: flex; flex-wrap: wrap; gap: 10px; }
 .subscribe input { flex: 1 1 14em; min-height: 52px; padding: 12px 20px; border: 1.5px solid rgba(255, 255, 255, 0.5); border-radius: 999px; background: #fff; color: #2e2638; font: 500 16px/1 var(--body); }
 .subscribe .btn { min-height: 52px; }
+.subscribe-trap { position: absolute; left: -9999px; }
 .subscribe-status { min-height: 1.5em; margin: 12px 0 0; font-weight: 600; color: var(--text); }
 
 /* Page heroes */
