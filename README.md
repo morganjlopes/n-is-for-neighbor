@@ -25,7 +25,7 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Then open http://localhost:4000/n-is-for-neighbor/. The `Gemfile` pins the same Jekyll and plugin versions GitHub Pages uses.
+Then open http://localhost:4000/. The `Gemfile` pins the same Jekyll and plugin versions GitHub Pages uses.
 
 ## Launch phases
 
@@ -92,4 +92,9 @@ Other images follow the same pattern: several widths, each listed in a `srcset` 
 
 ## Custom domain
 
-Add a `CNAME` file containing the domain, point DNS at GitHub Pages, then in `_config.yml` set `url` to the domain and `baseurl` to an empty string. Every link and canonical URL follows from those two values.
+The site is served at https://www.nisforneighbor.com. `CNAME` holds that hostname, and `url`/`baseurl` in `_config.yml` match it. DNS lives in Cloudflare, every record DNS only (grey cloud) so GitHub can issue the certificate:
+
+- `www` CNAME to `morganjlopes.github.io`
+- apex A records 185.199.108.153 to 185.199.111.153 and AAAA 2606:50c0:8000::153 to 8003::153
+
+GitHub Pages redirects the apex to `www`. Turning on Cloudflare's proxy later needs SSL mode Full (strict), or requests loop.
